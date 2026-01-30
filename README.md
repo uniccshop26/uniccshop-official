@@ -1,2 +1,5 @@
-# uniccshop-official
-Official repository of UNICC / Uniccshop
+# UNICC / Uniccshop
+
+Official GitHub repository of the UNICC brand.
+
+Website: https://uniccshop.cz
